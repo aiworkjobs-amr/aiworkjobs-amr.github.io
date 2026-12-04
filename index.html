@@ -65,7 +65,7 @@ list.slice(0,400).forEach(j=>{const d=document.createElement('div');d.className=
 const tg=[];if(j.p)tg.push('<span class="tag pri">'+t.pri+'</span>');tg.push('<span class="tag">'+(lg==='ar'?SAR[j.s]||j.s:j.s)+'</span>');j.l.forEach(x=>tg.push('<span class="tag">'+x+'</span>'));
 d.innerHTML='<h3></h3><div class="tags">'+tg.join('')+'</div><div class="srcl">'+srcOf(j)+'</div>'+(srcOf(j)==='AfterQuery'?'<div class="srcn">'+t.aqnote+'</div>':'')+(j.u?'<a class="btn" target="_blank" rel="sponsored noopener" href="'+j.u+'">'+t.apply+'</a>':'<span class="btn off">'+t.soon+'</span>');
 d.querySelector('h3').textContent=j.t;g.appendChild(d)});
-$('empty').hidden=list.length>0;$('empty').textContent=t.none$('payH').textContent=t.payH;$('payDisc').textContent=t.payDisc;$('paygrid').innerHTML=PAY.map(p=>'<div class="card"><h3>'+p.t[lg]+'</h3><div class="tags"><span class="tag">'+p.b[lg]+'</span></div><div class="srcl">'+p.src+'</div><p>'+p.d[lg]+'</p><a class="btn" target="_blank" rel="sponsored noopener" href="'+p.u+'">'+p.c[lg]+'</a></div>').join('')}
+$('empty').hidden=list.length>0;$('empty').textContent=t.none;$('payH').textContent=t.payH;$('payDisc').textContent=t.payDisc;$('paygrid').innerHTML=PAY.map(p=>'<div class="card"><h3>'+p.t[lg]+'</h3><div class="tags"><span class="tag">'+p.b[lg]+'</span></div><div class="srcl">'+p.src+'</div><p>'+p.d[lg]+'</p><a class="btn" target="_blank" rel="sponsored noopener" href="'+p.u+'">'+p.c[lg]+'</a></div>').join('')}
 $('q').oninput=e=>{q=e.target.value;render();$('q').focus()};$('langSel').onchange=e=>{ln=e.target.value;render()};$('ready').onchange=render;
 $('lang').onclick=()=>{lg=lg==='ar'?'en':'ar';render()};render();
 </script></body></html>
